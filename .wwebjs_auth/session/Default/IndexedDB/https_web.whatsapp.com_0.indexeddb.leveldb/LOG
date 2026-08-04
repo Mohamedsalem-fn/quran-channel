@@ -1,0 +1,11 @@
+2026/05/22-12:07:01.668 da01 Reusing MANIFEST /home/elqary/Desktop/Projects/whatsapp-bot-0/quran-channel/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/22-12:07:01.669 da01 Recovering log #222
+2026/05/22-12:07:01.676 da01 Reusing old log /home/elqary/Desktop/Projects/whatsapp-bot-0/quran-channel/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000222.log 
+2026/05/22-12:07:02.822 da01 Compacting 1@1 + 5@2 files
+2026/05/22-12:07:02.924 da01 Generated table #225@1: 65340 keys, 2207174 bytes
+2026/05/22-12:07:03.009 da01 Generated table #226@1: 64894 keys, 2269433 bytes
+2026/05/22-12:07:03.067 da01 Generated table #227@1: 20025 keys, 2168921 bytes
+2026/05/22-12:07:03.123 da01 Generated table #228@1: 9692 keys, 2194311 bytes
+2026/05/22-12:07:03.173 da01 Generated table #229@1: 16610 keys, 1295522 bytes
+2026/05/22-12:07:03.173 da01 Compacted 1@1 + 5@2 files => 10135361 bytes
+2026/05/22-12:07:03.175 da01 compacted to: files[ 0 0 5 0 0 0 0 ]

@@ -1,0 +1,48 @@
+{
+  "channelId": "120363407625954889@newsletter",
+  "adminNumber": "201015817243@c.us",
+  "delayMinutes": 1,
+  "activeReciterIndex": 0,
+  "reciters": [
+    {
+      "id": 102,
+      "name": "الشيخ ماهر المعيقلي",
+      "server": "https://server12.mp3quran.net/maher/"
+    },
+    {
+      "id": 73,
+      "name": "الشيخ مشاري راشد العفاسي",
+      "server": "https://server8.mp3quran.net/afs/"
+    },
+    {
+      "id": 92,
+      "name": "الشيخ ياسر الدوسري",
+      "server": "https://server11.mp3quran.net/yasser/"
+    },
+    {
+      "id": 54,
+      "name": "الشيخ عبدالباسط عبدالصمد",
+      "server": "https://server7.mp3quran.net/basit/"
+    },
+    {
+      "id": 112,
+      "name": "الشيخ محمد صديق المنشاوي",
+      "server": "https://server10.mp3quran.net/minsh/"
+    },
+    {
+      "id": 55,
+      "name": "الشيخ محمود خليل الحصري",
+      "server": "https://server13.mp3quran.net/husr/"
+    },
+    {
+      "id": 62,
+      "name": "الشيخ عبدالرحمن السديس",
+      "server": "https://server11.mp3quran.net/sds/"
+    },
+    {
+      "id": 30,
+      "name": "الشيخ سعد الغامدي",
+      "server": "https://server7.mp3quran.net/s_gmd/"
+    }
+  ]
+}
